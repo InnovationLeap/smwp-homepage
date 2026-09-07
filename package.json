@@ -4,12 +4,12 @@
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.3",
     "@types/js-yaml": "^4.0.9",
-    "astro": "^7.2.4",
+    "astro": "^7.3.1",
     "astro-eslint-parser": "^3.1.0",
-    "eslint": "^10.9.0",
+    "eslint": "^10.10.0",
     "eslint-plugin-astro": "^3.1.0",
     "tailwindcss": "^4.3.3",
-    "typescript-eslint": "^8.67.0"
+    "typescript-eslint": "^8.69.0"
   },
   "scripts": {
     "dev": "astro dev --host",
@@ -21,11 +21,11 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.10",
-    "@astrojs/mdx": "^7.0.7",
+    "@astrojs/mdx": "^7.0.8",
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "js-yaml": "^5.3.0",
+    "js-yaml": "^5.4.1",
     "remark-breaks": "^4.0.0",
-    "swiper": "^14.1.0",
+    "swiper": "^14.2.0",
     "typescript": "^6.0.3"
   }
 }
